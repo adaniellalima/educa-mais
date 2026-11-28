@@ -1,42 +1,71 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Educa+ | Administração</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Educa+ | Administração</title>
+</head>
 <body>
-<header><p class="logo">Educa<span>+</span></p><nav aria-label="Menu principal"><ul><li><a href="principal.html">Início</a></li><li><a href="index.html">Criar uma conta</a></li><li><a href="login.html">Já sou participante</a></li><li><a href="adm.html">Adm</a></li></ul></nav></header>
-<main>
-<form class="form-caixa larga" id="form-cadastro">
-<h1>Administração</h1>
-<p>Cadastre novos usuários na aplicação.</p>
-<label for="nome">Nome do usuário</label><input type="text" id="nome" name="nome" required>
-<label for="email">E-mail</label><input type="email" id="email" name="email" required>
-<div class="acoes">
-<button class="botao" type="submit" id="btn-cadastrar">Cadastrar</button>
-<button class="botao botao-claro" type="button" id="btn-limpar">Limpar campos</button>
-</div>
-</form>
+    <header>
+        <p class="logo">Educa<span>+</span></p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="principal.html">Início</a></li>
+                <li><a href="index.html">Criar uma conta</a></li>
+                <li><a href="login.html">Já sou participante</a></li>
+                <li><a href="adm.html">Adm</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form class="form-caixa larga" id="form-cadastro">
+            <h1>Administração</h1>
+            <p>Cadastre novos usuários na aplicação.</p>
 
-<section class="lista-caixa" aria-label="Usuários cadastrados">
-<h2>Usuários cadastrados</h2>
-<div class="busca-linha">
-<div class="busca-texto">
-<label for="busca">Pesquisar</label>
-<input type="search" id="busca" placeholder="Digite para pesquisar">
-</div>
-<div class="busca-campo">
-<label for="campo-busca">Pesquisar em</label>
-<select id="campo-busca">
-<option value="todos">Nome e e-mail</option>
-<option value="nome">Nome</option>
-<option value="email">E-mail</option>
-</select>
-</div>
-</div>
-<p id="contador" aria-live="polite"></p>
-<ul id="lista"></ul>
-<button class="botao botao-claro" type="button" id="btn-excluir-todos">Excluir todos</button>
-</section>
-</main>
-<footer><p class="logo">Educa<span>+</span></p><p>Projeto 2 - Programação Web Front-End</p><p class="autor">Por <a href="https://adaniellalima.github.io/frontend_dani/">Daniella Lima</a></p></footer>
-<script src="adm.js"></script>
+            <label for="nome">Nome do usuário</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <div class="acoes">
+                <button class="botao" type="submit" id="btn-cadastrar">Cadastrar</button>
+                <button class="botao botao-claro" type="button" id="btn-limpar">Limpar campos</button>
+            </div>
+        </form>
+
+        <section class="lista-caixa" aria-label="Usuários cadastrados">
+            <h2>Usuários cadastrados</h2>
+
+            <div class="busca-linha">
+                <div class="busca-texto">
+                    <label for="busca">Pesquisar</label>
+                    <input type="search" id="busca" placeholder="Digite para pesquisar">
+                </div>
+                <div class="busca-campo">
+                    <label for="campo-busca">Pesquisar em</label>
+                    <select id="campo-busca">
+                        <option value="todos">Nome e e-mail</option>
+                        <option value="nome">Nome</option>
+                        <option value="email">E-mail</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="contador" aria-live="polite"></p>
+            <ul id="lista"></ul>
+            <button class="botao botao-claro" type="button" id="btn-excluir-todos">Excluir todos</button>
+        </section>
+    </main>
+    <footer>
+        <p class="logo">Educa<span>+</span></p>
+        <p>Projeto 2 - Programação Web Front-End</p>
+        <p class="autor">Por <a href="https://adaniellalima.github.io/frontend_dani/">Daniella Lima</a></p>
+    </footer>
+    <script src="adm.js"></script>
 </body>
 </html>
