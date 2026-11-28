@@ -242,3 +242,99 @@ footer a {
     position: absolute;
     left: -9999px;
 }
+/* ---------- Projeto 2: página Adm ---------- */
+.form-caixa.larga {
+    max-width: 700px;
+}
+
+.acoes {
+    display: flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.form-caixa .acoes .botao {
+    margin-top: 0;
+    width: auto;
+    flex: 1;
+    padding: .6rem 1rem;
+}
+
+.botao-claro {
+    background: var(--branco);
+    border: 2px solid var(--tinta);
+}
+
+.lista-caixa {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: var(--branco);
+    border: 2px solid var(--tinta);
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+}
+
+.lista-caixa label {
+    display: block;
+    font-weight: 700;
+}
+
+.lista-caixa input,.lista-caixa select {
+    width: 100%;
+    padding: .6rem;
+    border: 2px solid var(--tinta);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.lista-caixa input:focus,.lista-caixa select:focus {
+    outline: 3px solid var(--sol);
+    outline-offset: 2px;
+}
+
+.busca-linha {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.busca-texto {
+    flex: 2 1 220px;
+}
+
+.busca-campo {
+    flex: 1 1 160px;
+}
+
+.lista-caixa ul {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+}
+
+.lista-caixa li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: .75rem 0;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.item-info small {
+    color: var(--tinta);
+    opacity: .75;
+}
+
+.botao-pequeno {
+    padding: .3rem 1.25rem;
+}
